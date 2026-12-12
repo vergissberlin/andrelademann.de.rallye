@@ -15,7 +15,7 @@
     "xstate": "latest"
   },
   "devDependencies": {
-    "@netlify/functions": "^6.0.0",
+    "@netlify/functions": "^7.0.0",
     "vitest": "latest"
   }
 }
